@@ -2,7 +2,7 @@
 
 ## Customer Segmentation, Product Recommendation & Business Analytics
 
-🔗 **Live App:** *(Add your Streamlit deployment URL here after deployment)*
+🔗 **Live App:** https://retail-customer-intelligence-platform-jkmnnfvutrpugbsn2wyyox.streamlit.app
 
 🔗 **GitHub Repository:** https://github.com/PavanPatelN/retail-customer-intelligence-platform
 
