@@ -45,6 +45,10 @@ An interactive **Streamlit** web application provides business users with custom
 - UnitPrice
 - Country
 
+> **Note:** The original dataset files (`online_retail.csv` and `cleaned_online_retail.csv`) are not included in this GitHub repository because they exceed GitHub's web upload size limit. To keep the repository lightweight and accessible, only the source code, notebooks, and trained model are provided.
+>
+> You can download the Online Retail dataset from the UCI Machine Learning Repository or another publicly available source, then place the dataset files inside the `data/` folder before running the application.
+
 ---
 
 # 🧠 Methodology
